@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local AI speech studio for text-to-speech and audio transcription.">
+  <title>VoiceAI — Speech Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="logo">🎙️ VoiceAI</div>
+      <p>Turn text into speech and audio into text.</p>
+    </header>
+    <nav class="tabs" aria-label="VoiceAI tools">
+      <button class="tab active" data-tab="tts" type="button">Text to Speech</button>
+      <button class="tab" data-tab="stt" type="button">Speech to Text</button>
+    </nav>
+
+    <section id="tts" class="panel active">
+      <h2>Generate speech</h2>
+      <p>Enter text and let Kokoro speak it aloud.</p>
+      <textarea id="textInput" maxlength="2000" placeholder="Type something you want to hear..." aria-label="Text to speak"></textarea>
+      <div class="meta"><span id="charCount">0 / 2000</span></div>
+      <button id="generateBtn" class="primary" type="button">Generate Audio</button>
+      <p id="ttsStatus" class="status" role="status" aria-live="polite"></p>
+      <div id="audioResult" hidden>
+        <audio id="audioPlayer" controls></audio>
+        <a id="downloadLink" download="speech.wav">Download audio</a>
+      </div>
+    </section>
+
+    <section id="stt" class="panel">
+      <h2>Transcribe audio</h2>
+      <p>Upload a recording and let Faster-Whisper transcribe it.</p>
+      <input id="audioInput" type="file" accept=".wav,.mp3,.m4a,.ogg,.flac,.webm,audio/*" aria-label="Choose audio file">
+      <button id="transcribeBtn" class="primary" type="button">Transcribe Audio</button>
+      <p id="sttStatus" class="status" role="status" aria-live="polite"></p>
+      <div id="transcriptResult" hidden>
+        <label for="transcript">Transcript</label>
+        <textarea id="transcript" readonly></textarea>
+        <p id="language"></p>
+        <button id="copyBtn" class="secondary" type="button">Copy transcript</button>
+      </div>
+    </section>
+    <footer>Powered by Kokoro · Faster-Whisper · FastAPI</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
