@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+pydantic
+pypdf
+python-multipart
+PyJWT[crypto]>=2.10,<3
+google-genai
+groq

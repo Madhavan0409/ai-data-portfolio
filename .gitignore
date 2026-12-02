@@ -2,3 +2,19 @@
 __pycache__/
 *.py[cod]
 .env
+.env.local
+# Local editor settings
+.vscode/
+
+# Local databases and uploaded data
+data/
+
+# Archives
+*.zip
+
+# Frontend dependencies and build output
+**/node_modules/
+**/dist/
+
+# Accidental nested frontend environment file
+frontend/frontend/.env.local
