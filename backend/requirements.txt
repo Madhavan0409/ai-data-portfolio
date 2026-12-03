@@ -8,3 +8,4 @@ python-multipart
 PyJWT[crypto]>=2.10,<3
 google-genai
 groq
+psycopg[binary]>=3.2.9,<4
