@@ -398,7 +398,10 @@ def get_messages(conversation_id: str, user_id: str) -> list[dict]:
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://ai-data-portfolio-zeta.vercel.app",
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
