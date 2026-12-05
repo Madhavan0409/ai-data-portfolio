@@ -281,9 +281,9 @@ function ChatPage() {
           <div>
             <span className="chat-model-icon"><Bot size={18} /></span>
             <strong>AI Assistant</strong>
-            <span className="model-badge">Qwen 2.5</span>
+            <span className="model-badge">GPT-OSS 20B</span>
           </div>
-          <span className="local-status"><span className="status-dot" />Local model</span>
+          <span className="local-status"><span className="status-dot" />Groq API</span>
         </header>
 
         <div className="chat-content" ref={chatContentRef}>

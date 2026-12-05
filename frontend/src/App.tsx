@@ -199,8 +199,8 @@ function App() {
                   <span>AI Model</span>
                   <Sparkles size={20} />
                 </div>
-                <h2 className="model-name">Qwen 2.5</h2>
-                <p><span className="status-dot"></span> Local model</p>
+                <h2 className="model-name">GPT-OSS 20B</h2>
+                <p><span className="status-dot"></span> Groq API</p>
               </div>
             </section>
 
