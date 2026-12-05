@@ -27,7 +27,7 @@ The project combines a React + TypeScript single-page app with a FastAPI backend
 
 | Secure authentication | Workspace dashboard |
 |---|---|
-| ![Login screen](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+| ![Login screen](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png?v=2) |
 
 > Captured from the running frontend. The dashboard uses demo data so the portfolio screenshot does not expose a private workspace.
 
